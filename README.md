@@ -1,59 +1,43 @@
-# Muhammad Shoaib
+<h1>Muhammad Shoaib</h1>
 
-AI Engineer based in Karachi, Pakistan. I build generative and agentic AI systems — multi-agent workflows, RAG pipelines, and the full-stack applications around them.
+<p><strong>AI Engineer & Data Analyst: AI agents and data systems that actually ship.</strong></p>
 
-My day job is Senior QC Chemist and ISO/IEC 17025 Technical Lead Auditor at a petroleum refining facility, which is where most of my engineering problems come from: lab data trapped in spreadsheets, manual compliance records, and reporting workflows that should have been automated a decade ago.
+I build multi-agent systems, RAG assistants and analytics dashboards that turn messy business and operations data into decisions, with the rigour of 10+ years in industrial quality control.
 
-Open to freelance and remote work in AI engineering, automation, and data analytics.
+**Portfolio** → [portfolio-shoaib-ai.vercel.app](https://portfolio-shoaib-ai.vercel.app) &nbsp;·&nbsp; **Hire me** → [Upwork](https://www.upwork.com/freelancers/mohammadshoaib4) · [LinkedIn](https://www.linkedin.com/in/muhammad-shoaib-haroon/) · [Email](mailto:shoaibharoonai@gmail.com) · [WhatsApp](https://wa.me/6594720354)
 
 ---
 
-## Currently working on
+### What I build
 
-- Multi-agent systems using the OpenAI Agents SDK and Claude
-- Retrieval-augmented chatbots and conversational assistants (including WhatsApp deployments)
-- Replacing manual laboratory and QC processes with full-stack applications
+- **Agentic AI systems.** Multi-agent workflows with tool calling, traces and human sign-off. The LLM handles language; deterministic code makes the decisions.
+- **Data analytics & dashboards.** Clean data models, SQL, Python, Power BI, Tableau and Excel dashboards, SPC trends and KPI reporting.
+- **RAG assistants.** Website chat widgets, WhatsApp bots, question-to-SQL over business records.
+- **AI-powered web apps.** Next.js apps and business sites with an AI assistant, SEO and analytics built in.
 
-## Selected projects
+### Selected work
 
-**[Hazir AI Orchestrator](https://github.com/shoaibharoon10/Hazir-AI-Orchestrator)**
-Service orchestration platform for the informal economy. Multi-agent workflow that parses Urdu and Roman Urdu requests, matches them to available service providers, and coordinates the handoff. FastAPI backend with mobile client integration.
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **QC Laboratory Information System** · *private* | LAN-only LIMS that replaced a refinery lab's wiped-daily Excel boards. 42,000+ historical samples migrated, SPC/Westgard trends, full audit log, no internet at runtime. Approved by management for rollout. | Next.js 16 · SQLite (WAL) · Drizzle |
+| **QC Analytics Dashboard** · *private* | Excel analytics over a 24/7 lab's linked record files: trend charts and redesigned daily results boards for three units, used by the control room. | Excel |
+| [**RefineryOps Sentinel AI**](https://github.com/shoaibharoon10/refineryops-sentinel-ai) | Tank-farm mass balance per ASTM D1250. When variance crosses 0.25%, an agent investigates and drafts an ISO 17025 NCR + CAPA for human sign-off. | FastAPI · Qwen · Neon · Next.js |
+| [**ChemiShield AI**](https://github.com/shoaibharoon10/ChemiShield) | Lab chemical safety: storage-compatibility auditing, multi-agent reaction debate, pH-locked waste discharge, offline-first. | FastAPI · Gemini · React · SQLite WASM |
+| [**Hazir AI Orchestrator**](https://github.com/shoaibharoon10/Hazir-AI-Orchestrator) | 7-agent pipeline turning Roman Urdu requests into ranked, priced, booked home-service jobs. 152 passing tests. | FastAPI · Gemini · Firestore |
+| [**SentinelOps AI**](https://github.com/shoaibharoon10/splunk-sentinelops-ai) | SOC triage: 7 agents plan Splunk SPL, collect evidence, score risk and draft the report, with analyst approval on every action. [Demo ▶](https://www.youtube.com/watch?v=yfrEUxkrPWU) | FastAPI · Splunk · Next.js |
+| **TaleVerse Studio** · *private* | 5-agent content pipeline: daily research → script → video-generation prompts → edit plan → publishing metadata, with human approval gates. | Python · Gemini · Claude |
+| [**Dirtless Squad**](https://www.dirtlesssquad.com) · *client* | Live site, quote funnel and AI chat assistant for a Toronto-area cleaning company. | Next.js · FastAPI · Groq · Supabase |
 
-**[Todo AI Chatbot](https://github.com/shoaibharoon10/todo-ai-chatbot-phase3)**
-Conversational task management system. Natural-language input is parsed into structured actions against a persistent backend, so tasks can be created, queried, and updated without leaving the chat interface.
+More: [TaskFlow AI](https://github.com/shoaibharoon10/todo-ai-chatbot-phase3) · [TaskPulse on Kubernetes](https://github.com/shoaibharoon10/todo-taskpulse-phase4) · [Physical AI Textbook (RAG)](https://github.com/shoaibharoon10/humanoid-robotics-course-book) · [Chess Kingdom 3D](https://chess-kigdom3-d.vercel.app/)
 
-**[ChessKingdom3D](https://github.com/shoaibharoon10/ChessKingdom3D)**
-Browser-based 3D chess implementation. Covers move generation, rule validation, and game-state management alongside the rendering layer.
+### Stack
 
-**[Humanoid Robotics Course Book](https://github.com/shoaibharoon10/humanoid-robotics-course-book)**
-Structured learning resource covering humanoid robotics fundamentals — kinematics, control, and perception concepts organised into a teachable sequence.
+`Python` `SQL` `Power BI` `Tableau` `Excel` `R` `TypeScript` `Next.js` `FastAPI` `OpenAI Agents SDK` `Gemini` `Claude` `Qwen` `Groq` `RAG` `PostgreSQL` `SQLite` `Drizzle` `Tailwind` `Docker` `Kubernetes` `Vercel`
 
-## Technical skills
+### Certifications
 
-| Area | Tools |
-| --- | --- |
-| AI / ML | OpenAI Agents SDK, Claude, LangChain, RAG, TensorFlow, PyTorch |
-| Backend | Python, FastAPI, Node.js, REST APIs |
-| Frontend | TypeScript, Next.js, React, Tailwind CSS |
-| Data | SQL, PostgreSQL, MySQL, MongoDB, Pandas, Power BI, R |
-| Infrastructure | Docker, Git, Firebase, Vercel |
+Google Data Analytics Professional Certificate · IBM Data Science Methodology · Microsoft Power BI · Oracle SQL & PL/SQL (NAVTTC) · AI Using Python, Data Analytics & BI, MERN (DigiSkills) · Cisco Python Essentials 1 · GIAIC Agentic AI · ISO/IEC 17025:2017 Certified Assessor · M.Phil Organic Chemistry
 
-## Background
+Hackathons: Google Antigravity Pakistan 2026 · Splunk Agentic Ops 2026
 
-- **M.Phil Chemistry** (Renewable Energy) · **M.Sc Organic Chemistry**
-- **Senior QC Chemist**, petroleum refining facility — since 2015
-- **ISO/IEC 17025** Technical Lead Auditor
-- **Google Data Analytics** Professional Certificate
-
-## Contact
-
-- Email — [shoaibharoon10@gmail.com](mailto:shoaibharoon10@gmail.com)
-- LinkedIn — [linkedin.com/in/muhammad-shoaib-haroon](https://linkedin.com/in/muhammad-shoaib-haroon)
-- Upwork — [upwork.com/freelancers/mohammadshoaib4](https://www.upwork.com/freelancers/mohammadshoaib4)
-
-<!--
-Optional. Uncomment if you want one stats card at the bottom.
-Keep it to one — a wall of widgets reads as junior.
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=shoaibharoon10&show_icons=true&hide_border=true&theme=default" alt="GitHub stats" />
--->
+<sub>Open to remote roles and freelance projects with teams in the US, Canada, Europe, Australia and the Gulf.</sub>
