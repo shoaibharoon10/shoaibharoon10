@@ -1,18 +1,22 @@
 <h1>Muhammad Shoaib</h1>
 
-<p><strong>AI Engineer & Data Analyst: AI agents and data systems that actually ship.</strong></p>
+<p><strong>Founder & CEO, <a href="https://portfolio-shoaib-ai.vercel.app">SM AI Labs</a> · AI Engineer & Data Analyst</strong></p>
 
-I build multi-agent systems, RAG assistants and analytics dashboards that turn messy business and operations data into decisions, with the rigour of 10+ years in industrial quality control.
+I lead **SM AI Labs**, an AI engineering studio that builds AI agents, WhatsApp and chat bots, business automation, e-commerce systems and data dashboards for companies worldwide. I bring the rigour of 10+ years in industrial quality control to every system we ship.
 
-**Portfolio** → [portfolio-shoaib-ai.vercel.app](https://portfolio-shoaib-ai.vercel.app) &nbsp;·&nbsp; **Hire me** → [Upwork](https://www.upwork.com/freelancers/mohammadshoaib4) · [LinkedIn](https://www.linkedin.com/in/muhammad-shoaib-haroon/) · [Email](mailto:shoaibharoonai@gmail.com) · [WhatsApp](https://wa.me/6594720354)
+**SM AI Labs** → [portfolio-shoaib-ai.vercel.app](https://portfolio-shoaib-ai.vercel.app) · [WhatsApp +92 337 6245222](https://wa.me/923376245222) · [smailabs26@gmail.com](mailto:smailabs26@gmail.com)
+
+**Me** → [LinkedIn](https://www.linkedin.com/in/muhammad-shoaib-haroon/) · [Upwork](https://www.upwork.com/freelancers/mohammadshoaib4) · [Email](mailto:shoaibharoonai@gmail.com)
 
 ---
 
-### What I build
+### What SM AI Labs builds
 
 - **Agentic AI systems.** Multi-agent workflows with tool calling, traces and human sign-off. The LLM handles language; deterministic code makes the decisions.
 - **Data analytics & dashboards.** Clean data models, SQL, Python, Power BI, Tableau and Excel dashboards, SPC trends and KPI reporting.
 - **RAG assistants.** Website chat widgets, WhatsApp bots, question-to-SQL over business records.
+- **WhatsApp & chat bots.** 24/7 WhatsApp assistants for orders, bookings and support, plus OpenClaw assistants on WhatsApp, Discord and Telegram.
+- **E-commerce & POS.** Online stores with WhatsApp checkout, and POS / inventory sync with dashboards.
 - **AI-powered web apps.** Next.js apps and business sites with an AI assistant, SEO and analytics built in.
 
 ### Selected work
@@ -40,4 +44,4 @@ Google Data Analytics Professional Certificate · IBM Data Science Methodology �
 
 Hackathons: Google Antigravity Pakistan 2026 · Splunk Agentic Ops 2026
 
-<sub>Open to remote roles and freelance projects with teams in the US, Canada, Europe, Australia and the Gulf.</sub>
+<sub>SM AI Labs works with businesses in the US, Canada, Europe, Australia, the Gulf and Pakistan.</sub>
